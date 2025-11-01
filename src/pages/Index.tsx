@@ -91,7 +91,7 @@ const Index = () => {
                       <ArrowRight className="ml-2 w-5 h-5" />
                     </Link>
                   </Button>
-                  <Button asChild size="lg" variant="outline" className="text-lg h-14 px-8">
+                  <Button asChild size="lg" className="bg-gradient-to-r from-primary to-accent text-lg h-14 px-8">
                     <Link to="/features">Explore Features</Link>
                   </Button>
                 </div>
