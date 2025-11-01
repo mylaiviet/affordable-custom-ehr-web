@@ -12,18 +12,22 @@ const Header = () => {
     { name: "Features", href: "/features" },
     { name: "Pricing", href: "/pricing" },
     { name: "About", href: "/about" },
+    { name: "Blog", href: "/blog" },
     { name: "Contact", href: "/contact" },
   ];
 
   const isActive = (href: string) => location.pathname === href;
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <nav className="container flex h-16 items-center justify-between">
-        <Link to="/" className="flex items-center space-x-2">
-          <span className="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            Affordable CustomEHR
-          </span>
+    <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <nav className="container flex h-16 items-center justify-between border-b border-border/40">
+        <Link to="/" className="flex items-center">
+          {/* Logo Image */}
+          <img 
+            src="/LOGO.jpg" 
+            alt="Affordable CustomEHR Logo" 
+            className="h-14 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop Navigation */}
@@ -63,6 +67,7 @@ const Header = () => {
           )}
         </button>
       </nav>
+      <div className="w-full h-0.5 bg-[#DC2626]"></div>
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
